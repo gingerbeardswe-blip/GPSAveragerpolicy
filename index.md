@@ -6,7 +6,7 @@ This Privacy Policy describes how your information is handled when you use our m
 
 ## 1. Information Collection and Use
 The App is designed to average multiple GPS positions. 
-* **Location Data:** The App requires access to your device's GPS location to function. This location data is processed strictly in real-time and is stored exclusively on your local device. 
+* **Location Data:** The App requires access to your device's GPS location to function. This location data is processed and stored exclusively on your local device. 
 * **No Server Transfer:** We do not collect, transmit, store, or share any of your location data, personal information, or usage statistics to any external servers or third parties. Everything stays on your phone.
 
 ## 2. Third-Party Services
